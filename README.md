@@ -1,6 +1,6 @@
 # Galaxy Defender v1.0.1 — پروژه کامل Godot (Release Candidate)
 
-این ZIP شامل **سورس قابل ویرایش** بازی است؛ APK از داخل Godot شما ساخته می‌شود. بازی آفلاین است و نیازی به Laravel، حساب کاربری یا اینترنت ندارد.
+این ZIP شامل **سورس قابل ویرایش** بازی است؛ APK از داخل Godot شما ساخته می‌شود. بازی آفلاین است و نیازی به حساب کاربری یا اینترنت ندارد.
 
 ## امکانات قابل بازی
 
@@ -53,5 +53,3 @@ python .\tools\test_v101_touch_static.py
 - `tools/phase8_smoke.gd`: smoke-test داخل Godot
 - `RELEASE_CHECKLIST_FA.md`: چک‌لیست انتشار و امضای اندروید
 - `TEST_PLAN_FA.md`: تست دستی روی گوشی
-
-**مرز بررسی:** موفقیت تست آفلاین به معنی اجرای موفق در Godot/Android نیست. تا تأیید دستی، نسخه Release Candidate است.
